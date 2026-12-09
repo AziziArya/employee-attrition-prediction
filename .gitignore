@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+# the Kaggle dataset is not redistributed (license unknown) — download it, see data/README.md
+data/*.csv
+models/
+*.keras
+*.h5
+*.joblib
+catboost_info/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
